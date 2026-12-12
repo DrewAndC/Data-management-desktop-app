@@ -43,8 +43,3 @@ Select the three CSV files:
 - Data_Cafe.csv
   
 View dashboards and forecasts
-
-# AI Declaration 
-We used generative AI (ChatGPT) to support aspects of this project, including debugging assistance, refining code structure, and improving clarity in documentation. AI was also used to help explore approaches for data processing and forecasting implementation.
-
-All AI-generated suggestions were critically evaluated, tested, and modified where necessary, thus we take full responsibility for the accuracy, integrity, and completeness of the submitted work.
